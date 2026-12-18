@@ -1,0 +1,17 @@
+{
+  "name": "gro-cro-hypothesis-testing-roadmap",
+  "displayName": "Building a Data-Backed Conversion Rate Optimization (CRO) Roadmap (Xây dựng lộ trình tối ưu tỷ lệ chuyển đổi (CRO) dựa trên dữ liệu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-cro-hypothesis-testing-roadmap",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building a Data-Backed Conversion Rate Optimization (CRO) Roadmap | Xây dựng lộ trình tối ưu tỷ lệ chuyển đổi (CRO) dựa trên dữ liệu - Thiết lập lộ trình thử nghiệm CRO có thứ tự ưu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-cro-hypothesis-testing-roadmap (Xây dựng lộ trình tối ưu tỷ lệ chuyển đổi (CRO) dựa trên dữ liệu) to my current task",
+    "Validate inputs and checklist for gro-cro-hypothesis-testing-roadmap"
+  ]
+}
